@@ -1,0 +1,132 @@
+{
+    "banners": [
+        {
+            "id": 1,
+            "image": "uploads\/product_1778520497_66d7ad77.jpg",
+            "title": "T-MAX-OS",
+            "subtitle": " \" \u1008\u1031\u1038\u101d\u101a\u103a\u101b\u102f\u1036\u1010\u1004\u103a\u1019\u101f\u102f\u1010\u103a\u1018\u1030\u1038\u104a \u1019\u1004\u103a\u1038\u101b\u1032\u1037 \u1005\u1010\u102d\u102f\u1004\u103a\u1000\u102d\u102f\u1015\u102b \u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1015\u1031\u1038\u1019\u103e\u102c T-MAX-OS\"",
+            "btnText": "Shop Now"
+        },
+        {
+            "id": 2,
+            "image": "uploads\/product_1778520643_27c1e4eb.jpg",
+            "title": "Next-Gen Smartphones",
+            "subtitle": "\" \u1019\u1004\u103a\u1038\u101b\u103e\u102c\u1014\u1031\u1010\u1032\u1037 \u1021\u101b\u102c\u101b\u102c\u1010\u102d\u102f\u1004\u103a\u1038\u104a \u1019\u1004\u103a\u1038\u101c\u102d\u102f\u1001\u103b\u1004\u103a\u1010\u1032\u1037 \u1021\u101b\u100a\u103a\u1021\u101e\u103d\u1031\u1038\u1010\u102d\u102f\u1004\u103a\u1038... T-MAX-OS \u1019\u103e\u102c \u1021\u1006\u102f\u1036\u1038\u101e\u1010\u103a\u101c\u102d\u102f\u1000\u103a\u1015\u102b\u104b \"",
+            "btnText": "Explore Phones"
+        },
+        {
+            "id": 3,
+            "image": "uploads\/product_1778520828_d2e24492.jpg",
+            "title": "Best Sell",
+            "subtitle": " \" T-MAX-OS: \u1021\u1014\u102c\u1002\u1010\u103a\u1000\u102d\u102f \u1019\u1004\u103a\u1038\u101c\u1000\u103a\u1011\u1032 \u1021\u101b\u1031\u102c\u1000\u103a\u1015\u102d\u102f\u1015\u1031\u1038\u1019\u101a\u1037\u103a Shopping Partner \"",
+            "btnText": "Shop Now"
+        }
+    ],
+    "categories": [
+        "Laptops",
+        "Smartphones",
+        "Monitors",
+        "Audio",
+        "Wearables",
+        "Tablets"
+    ],
+    "products": [
+        {
+            "id": 7,
+            "name": "Nothing Speakers",
+            "category": "Audio",
+            "price": 500,
+            "oldPrice": 799,
+            "image": "uploads\/product_1778516793_81ac4226.jpg",
+            "stock": 100,
+            "rating": 0,
+            "badge": "New",
+            "description": "Nothing Speakers White"
+        },
+        {
+            "id": 8,
+            "name": "Nothing speakers",
+            "category": "Audio",
+            "price": 500,
+            "oldPrice": 700,
+            "image": "uploads\/product_1778517327_219eb58d.jpg",
+            "stock": 10,
+            "rating": 0,
+            "badge": "New",
+            "description": "Nothing Speakers Black"
+        },
+        {
+            "id": 9,
+            "name": "Nothing Headphones",
+            "category": "Audio",
+            "price": 599,
+            "oldPrice": 799,
+            "image": "uploads\/product_1778517592_4d9e57e1.jpg",
+            "stock": 100,
+            "rating": 0,
+            "badge": "New",
+            "description": "Industrial design of Nothing headphones"
+        },
+        {
+            "id": 10,
+            "name": "HP-01",
+            "category": "Audio",
+            "price": 499,
+            "oldPrice": 599,
+            "image": "uploads\/product_1778522796_ba2184bc.jpg",
+            "stock": 10,
+            "rating": 0,
+            "badge": "New",
+            "description": "Quick Midnight grind, headphones inspired from Teenage engineering. Embracing the tactile feature."
+        },
+        {
+            "id": 11,
+            "name": "Sony headphones",
+            "category": "Audio",
+            "price": 300,
+            "oldPrice": 599,
+            "image": "uploads\/product_1778522932_72b8f757.jpg",
+            "stock": 10,
+            "rating": 0,
+            "badge": "New",
+            "description": "Clear the noise with these."
+        }
+    ],
+    "orders": [
+        {
+            "id": 1001,
+            "customer": "MG MG",
+            "product": "Nothing speaks ",
+            "amount": 500,
+            "status": "Pending"
+        },
+        {
+            "id": 1002,
+            "customer": "Jane Smith",
+            "product": "Quantum Smartphone X",
+            "amount": 899,
+            "status": "Shipped"
+        },
+        {
+            "id": 1003,
+            "customer": "Bob Johnson",
+            "product": "Wireless Headphones",
+            "amount": 299,
+            "status": "Pending"
+        },
+        {
+            "id": 1004,
+            "customer": "Alice Brown",
+            "product": "Smart Watch Pro",
+            "amount": 249,
+            "status": "Shipped"
+        },
+        {
+            "id": 1005,
+            "customer": "Charlie Wilson",
+            "product": "4K Monitor",
+            "amount": 549,
+            "status": "Delivered"
+        }
+    ]
+}
