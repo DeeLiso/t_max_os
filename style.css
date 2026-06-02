@@ -330,7 +330,7 @@
             position: relative;
             overflow: hidden;
             height: 500px;
-            margin-top: 92px;
+            margin-top: 108px;
         }
         .banner-slide {
             position: absolute;
@@ -536,10 +536,10 @@
             margin-bottom: 10px;
             display: -webkit-box;
             -webkit-line-clamp: 2;
+            line-clamp: 2;
             -webkit-box-orient: vertical;
             overflow: hidden;
             text-overflow: ellipsis;
-            min-height: calc(1.2rem * 1.6 * 2);
         }
 
         .product-price {
@@ -1472,7 +1472,7 @@
             .nav-icon-btn { width: 34px; height: 34px; font-size: 1rem; }
 
             /* Banner */
-            .banner { height: 350px; margin-top: 78px; }
+            .banner { height: 350px; margin-top: 98px; }
             .banner-content h1 { font-size: 1.6rem; margin-bottom: 12px; }
             .banner-content p { font-size: 0.92rem; margin-bottom: 18px; }
             .banner-content .btn { padding: 10px 22px; font-size: 0.85rem; }
@@ -1560,7 +1560,7 @@
             .cart-icon { font-size: 1.1rem; }
             .cart-count { width: 16px; height: 16px; font-size: 0.6rem; top: -6px; right: -6px; }
             .nav-login-btn, .btn-logout { padding: 5px 9px; font-size: 0.7rem; gap: 4px; }
-            .banner { height: 280px; margin-top: 70px; }
+            .banner { height: 280px; margin-top: 100px; }
             .banner-content h1 { font-size: 1.3rem; margin-bottom: 10px; }
             .banner-content p { font-size: 0.82rem; margin-bottom: 14px; }
             .products-grid { grid-template-columns: 1fr; gap: 15px; }
